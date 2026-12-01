@@ -9,8 +9,6 @@ A custom birthday website made with love to celebrate Kristina's special day.
 
 ## 🛠️ Built With
 * HTML5
-* CSS3
-* JavaScript
 
 ---
 *Made by Kritika • 2026*
